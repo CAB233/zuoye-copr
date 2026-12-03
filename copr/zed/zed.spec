@@ -2,7 +2,7 @@
 %global debug_package %{nil}
 
 Name:           zed
-Version:        1.30.2
+Version:        1.31.0
 Release:        1%{?dist}
 Summary:        General-purpose, multiplayer code editor
 
