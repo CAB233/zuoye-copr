@@ -3,7 +3,7 @@
 %global __brp_strip %{nil}
 
 Name:           opencode
-Version:        2.4.6
+Version:        2.5.0
 Release:        1%{?dist}
 Summary:        The open source coding agent
 
