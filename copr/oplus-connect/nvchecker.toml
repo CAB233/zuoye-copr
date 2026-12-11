@@ -1,0 +1,16 @@
+[oplus-connect-tag]
+source = "manual"
+manual = "0"
+
+[oplus-connect-date]
+source = "cmd"
+cmd = "curl -s https://api.github.com/repos/YuKongA/oplus-connect/commits/main | grep -m1 -o '\"date\": \"[^\"]*\"' | sed 's/[^0-9]//g' | cut -c1-8"
+
+[oplus-connect-commit]
+source = "cmd"
+cmd = "curl -s https://api.github.com/repos/YuKongA/oplus-connect/commits/main | grep -m1 -o '\"sha\": \"[^\"]*\"' | cut -d'\"' -f4 | cut -c1-7"
+
+[oplus-connect]
+source = "combiner"
+from = ["oplus-connect-tag", "oplus-connect-date", "oplus-connect-commit"]
+format = "$1^git$2.$3"
