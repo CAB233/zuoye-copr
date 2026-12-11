@@ -2,7 +2,7 @@
 %global debug_package %{nil}
 
 Name:           codex
-Version:        0.175.0
+Version:        0.177.0
 Release:        1%{?dist}
 Summary:        Lightweight coding agent that runs in your terminal
 
