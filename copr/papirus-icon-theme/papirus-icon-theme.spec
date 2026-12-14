@@ -1,5 +1,5 @@
 Name:           papirus-icon-theme
-Version:        20260801^git20261122.626182c
+Version:        20260801^git20261213.e37bfc3
 Release:        1%{?dist}
 Summary:        Free and open source SVG icon theme based on Paper Icon Set
 
