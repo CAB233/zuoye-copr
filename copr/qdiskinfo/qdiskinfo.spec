@@ -1,12 +1,12 @@
 Name:           qdiskinfo
 Version:        0.4
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        CrystalDiskInfo alternative for Linux
 
 License:        GPL-3.0-only
 URL:            https://github.com/edisionnano/QDiskInfo
 Source0:        %{url}/archive/%{version}/QDiskInfo-%{version}.tar.gz
-Source1:        https://downloads.sourceforge.net/crystalmarkretro/2.0.6/CrystalMarkRetro2_0_6Aoi.zip
+Source1:        https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5Aoi.zip/download
 
 BuildRequires:  cmake
 BuildRequires:  ninja-build
@@ -24,12 +24,12 @@ of modern hard disk drives.
 %prep
 %autosetup -n QDiskInfo-%{version}
 unzip -qo %{S:1}
-cp -v Resource/Theme/Aoi/SDAoiA-100.png dist/theme/good.png
-cp -v Resource/Theme/Aoi/SDAoiC-100.png dist/theme/caution.png
-cp -v Resource/Theme/Aoi/SDAoiD-100.png dist/theme/bad.png
-cp -v Resource/Theme/Aoi/SDAoiE-100.png dist/theme/unknown.png
-cp -v Resource/Theme/AoiLight/Background-300.png dist/theme/bg_light.png
-cp -v Resource/Theme/AoiNight/Background-300.png dist/theme/bg_dark.png
+cp -v CdiResource/themes/Aoi/SDdiskStatusGood-100.png dist/theme/good.png
+cp -v CdiResource/themes/Aoi/SDdiskStatusCaution-100.png dist/theme/caution.png
+cp -v CdiResource/themes/Aoi/SDdiskStatusBad-100.png dist/theme/bad.png
+cp -v CdiResource/themes/Aoi/SDdiskStatusUnknown-100.png dist/theme/unknown.png
+cp -v CdiResource/themes/AoiLight/AoiBackground-300.png dist/theme/bg_light.png
+cp -v CdiResource/themes/AoiNight/AoiBackground-300.png dist/theme/bg_dark.png
 
 %build
 %cmake -GNinja -Wno-dev \
