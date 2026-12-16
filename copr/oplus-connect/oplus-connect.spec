@@ -1,13 +1,11 @@
 Name:           oplus-connect
-Version:        0^git20261210.ca92841
+Version:        0.0.1
 Release:        1%{?dist}
 Summary:        An unofficial Linux client for O+ Connect
 
-%global         short_commit %(bash -c "echo '%{version}' | sed 's/.*\\.//'")
-
 License:        MIT
-URL:            https://github.com/YuKongA/oplus-connect
-Source:         %{url}/archive/%{short_commit}/oplus-connect-%{short_commit}.tar.gz
+URL:            https://github.com/CAB233/oplus-connect
+Source:         %{url}/archive/v%{version}/v%{version}.tar.gz
 
 Requires:       gstreamer1-plugins-bad-free
 Requires:       gstreamer1-plugins-base
@@ -18,11 +16,9 @@ Requires:       pipewire-gstreamer
 Requires:       vulkan-loader
 Requires:       xdg-desktop-portal
 
-
 BuildRequires:  cargo-rpm-macros
 BuildRequires:  gcc
 BuildRequires:  libxkbcommon-devel
-BuildRequires:  libxkbcommon-x11-devel
 BuildRequires:  pkgconfig(fontconfig)
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gstreamer-1.0)
