@@ -1,0 +1,5 @@
+[wu]
+source = "github"
+github = "dstrml/wu"
+use_latest_release = true
+prefix = "v"
