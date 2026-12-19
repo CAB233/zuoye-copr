@@ -6,7 +6,7 @@ Version:                    1.15.0~beta.3
 %gometa -L -f
 
 Name:           sing-box-testing
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        The universal proxy platform
 
 %global         upstream_version %{lua:print((rpm.expand("%version"):gsub("%~", "-", 1)))}
@@ -52,8 +52,6 @@ make update_certificates
 install -Dvm755 %{gobuilddir}/bin/sing-box -t %{buildroot}%{_bindir}/
 install -Dvm644 release/config/sing-box.service -t %{buildroot}%{_unitdir}/
 install -Dvm644 release/config/sing-box@.service -t %{buildroot}%{_unitdir}/
-install -Dvm644 release/config/sing-box.sysusers %{buildroot}%{_sysusersdir}/sing-box.conf
-install -Dvm644 release/config/sing-box.rules -t %{buildroot}%{_datadir}/polkit-1/rules.d/
 install -Dvm644 release/config/sing-box-split-dns.xml %{buildroot}%{_datadir}/dbus-1/system.d/sing-box.conf
 
 %{gobuilddir}/bin/sing-box completion bash | \
@@ -77,8 +75,6 @@ install -Dvm644 release/config/sing-box-split-dns.xml %{buildroot}%{_datadir}/db
 %doc release/config/config.json
 %{_bindir}/sing-box
 %{_unitdir}/sing-box*.service
-%{_sysusersdir}/sing-box.conf
-%{_datadir}/polkit-1/rules.d/sing-box.rules
 %{_datadir}/dbus-1/system.d/sing-box.conf
 %{bash_completions_dir}/sing-box
 %{zsh_completions_dir}/_sing-box
