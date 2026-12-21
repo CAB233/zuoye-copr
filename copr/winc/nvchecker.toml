@@ -1,0 +1,5 @@
+[winc]
+source = "github"
+github = "DEEIX-AI/Winc"
+use_latest_tag = true
+prefix = "v"
