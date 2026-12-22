@@ -2,7 +2,7 @@
 %global debug_package %{nil}
 
 Name:           deno
-Version:        2.9.9
+Version:        2.9.10
 Release:        1%{?dist}
 Summary:        A modern runtime for JavaScript and TypeScript
 
