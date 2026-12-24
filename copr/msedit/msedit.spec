@@ -14,8 +14,8 @@
 %endif
 
 Name:           msedit
-Version:        2.0.0
-Release:        2%{?dist}
+Version:        2.1.0
+Release:        1%{?dist}
 Summary:        Simple editor inspired by the MS-DOS Editor
 SourceLicense:  MIT
 # MIT OR Apache-2.0: libc v0.2.172
