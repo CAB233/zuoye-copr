@@ -2,7 +2,7 @@
 
 Name:           winc
 Version:        0.3.1031
-Release:        nightly.3
+Release:        1%{?dist}
 Summary:        A lighter, faster desktop code editor
 
 License:        GPL-3.0-or-later
