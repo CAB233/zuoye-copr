@@ -1,5 +1,5 @@
 Name:           oplus-connect
-Version:        0.0.1
+Version:        1.1.0
 Release:        1%{?dist}
 Summary:        An unofficial Linux client for O+ Connect
 
@@ -7,23 +7,26 @@ License:        MIT
 URL:            https://github.com/CAB233/oplus-connect
 Source:         %{url}/archive/v%{version}/v%{version}.tar.gz
 
-Requires:       gstreamer1-plugins-bad-free
-Requires:       gstreamer1-plugins-base
-Requires:       gstreamer1-plugins-good
 Requires:       iproute
-Requires:       libnice-gstreamer1
-Requires:       pipewire-gstreamer
+Requires:       libwayland-client
 Requires:       vulkan-loader
 Requires:       xdg-desktop-portal
 
 BuildRequires:  cargo-rpm-macros
 BuildRequires:  gcc
+BuildRequires:  cmake
 BuildRequires:  libxkbcommon-devel
 BuildRequires:  pkgconfig(fontconfig)
-BuildRequires:  pkgconfig(glib-2.0)
-BuildRequires:  pkgconfig(gstreamer-1.0)
-BuildRequires:  pkgconfig(gstreamer-plugins-base-1.0)
-BuildRequires:  pkgconfig(gstreamer-webrtc-1.0)
+BuildRequires:  pkgconfig(freetype2)
+BuildRequires:  pkgconfig(libavcodec)
+BuildRequires:  pkgconfig(libavutil)
+BuildRequires:  pkgconfig(libswscale)
+BuildRequires:  pkgconfig(libpipewire-0.3)
+BuildRequires:  pkgconfig(libspa-0.2)
+BuildRequires:  pkgconfig(opus)
+
+Recommends:     libva
+Suggests:       NetworkManager
 
 %description
 An unofficial Linux client for O+ Connect.
