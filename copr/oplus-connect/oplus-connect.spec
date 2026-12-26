@@ -1,5 +1,5 @@
 Name:           oplus-connect
-Version:        1.1.0
+Version:        1.1.0.1
 Release:        1%{?dist}
 Summary:        An unofficial Linux client for O+ Connect
 
