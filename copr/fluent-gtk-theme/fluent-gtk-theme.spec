@@ -1,5 +1,5 @@
 Name:           fluent-gtk-theme
-Version:        20250417^git20260817.7a49a46
+Version:        20261226^git20261226.781a4b2
 Release:        1%{?dist}
 Summary:        Fluent design gtk theme for linux desktops
 
