@@ -1,0 +1,5 @@
+[shh]
+source = "github"
+github = "desbma/shh"
+use_latest_tag = true
+prefix = "v"
