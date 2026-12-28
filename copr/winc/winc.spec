@@ -1,3 +1,6 @@
+# Workaround for COPR compile timeout.
+%global rustflags_debuginfo 1
+%global rustflags_codegen_units 16
 %global build_rustflags %build_rustflags -Clink-arg=-fuse-ld=lld
 
 Name:           winc
@@ -48,6 +51,9 @@ and built-in terminal.
 %{__cargo} fetch --locked --config net.offline=false
 
 %build
+# Workaround for COPR compile timeout.
+export CARGO_PROFILE_RPM_LTO=thin
+
 # Keep on-demand download for remote SSH winc-server binaries, while disabling
 # Winc's own in-app update checker by omitting WINC_UPDATE_PUBLIC_KEY.
 export WINC_UPDATE_CHANNELS="stable=https://winc.si/releases"
