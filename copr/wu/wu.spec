@@ -2,7 +2,7 @@
 %global debug_package %{nil}
 
 Name:           wu
-Version:        1.8.1
+Version:        1.9.0
 Release:        1%{?dist}
 Summary:        Code editor and agent workspace
 
