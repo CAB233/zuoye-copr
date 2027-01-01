@@ -4,7 +4,7 @@
 %global build_rustflags %build_rustflags -Clink-arg=-fuse-ld=lld
 
 Name:           winc
-Version:        0.4.0
+Version:        0.4.408
 Release:        1%{?dist}
 Summary:        A lighter, faster desktop code editor
 
