@@ -1,5 +1,5 @@
 Name:           maple-font
-Version:        8.0
+Version:        8.1
 Release:        1%{?dist}
 Summary:        Monospace font with round corner, ligatures, and nerd-font integration
 
